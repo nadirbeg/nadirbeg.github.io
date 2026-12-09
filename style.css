@@ -1,0 +1,264 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  color-scheme: light;
+  font-family: "DM Sans", sans-serif;
+  color: #17212b;
+  background: #f7f9fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --ink: #17212b;
+  --muted: #687584;
+  --accent: #286d68;
+  --line: #e6ebf0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header {
+  width: 100%;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.navigation {
+  width: min(1120px, calc(100% - 48px));
+  min-height: 76px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  font-family: "Manrope", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+.navigation-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 4vw, 42px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navigation-links a {
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.navigation-links a:hover,
+.navigation-links a:focus-visible,
+.navigation-links a[aria-current="page"] {
+  color: var(--accent);
+}
+
+main {
+  flex: 1;
+}
+
+.hero {
+  min-height: min(690px, 78vh);
+  padding: 72px 24px 80px;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(201, 230, 222, 0.45), transparent 44%),
+    #f7f9fc;
+  text-align: center;
+}
+
+.hero-content {
+  width: min(100%, 620px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.photo-frame {
+  width: 184px;
+  height: 184px;
+  margin-bottom: 28px;
+  padding: 4px;
+  overflow: hidden;
+  border: 1px solid #dce8e4;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 14px 36px rgba(37, 71, 66, 0.12);
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  letter-spacing: -0.055em;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.2rem);
+  line-height: 1.08;
+}
+
+.introduction {
+  max-width: 510px;
+  margin-top: 20px;
+}
+
+.introduction p,
+.section-heading > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.primary-link {
+  min-height: 48px;
+  margin-top: 30px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.primary-link:hover {
+  transform: translateY(-2px);
+  background: #205a56;
+}
+
+.primary-link:focus-visible,
+.navigation a:focus-visible {
+  outline: 3px solid #8fc4b9;
+  outline-offset: 4px;
+}
+
+.projects-section {
+  padding: 70px 24px 82px;
+  border-top: 1px solid var(--line);
+  background: #fff;
+  text-align: center;
+}
+
+.section-heading {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.section-heading h2 {
+  margin-bottom: 12px;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.site-footer {
+  padding: 23px 24px;
+  border-top: 1px solid var(--line);
+  background: #fff;
+  color: var(--muted);
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 560px) {
+  .navigation {
+    width: calc(100% - 36px);
+    min-height: 68px;
+  }
+
+  .brand {
+    font-size: 1rem;
+  }
+
+  .navigation-links {
+    gap: 16px;
+  }
+
+  .navigation-links a {
+    font-size: 0.84rem;
+  }
+
+  .hero {
+    min-height: 620px;
+    padding: 58px 22px 68px;
+  }
+
+  .photo-frame {
+    width: 156px;
+    height: 156px;
+  }
+
+  .introduction p,
+  .section-heading > p:last-child {
+    font-size: 0.98rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

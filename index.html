@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Personal portfolio home page">
+    <title>Home | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="brand" href="#home">Portfolio</a>
+        <ul class="navigation-links">
+          <li><a href="#home" aria-current="page">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="intro-title">
+        <div class="hero-content">
+          <div class="photo-frame">
+            <img
+              class="profile-photo"
+              src="images/profile-placeholder.svg"
+              alt="Profile photo placeholder"
+              width="176"
+              height="176"
+            >
+          </div>
+          <p class="eyebrow">SITE 1101 · ADA University</p>
+          <h1 id="intro-title">Hello, and welcome.</h1>
+          <div class="introduction" id="about">
+            <p>
+              Add a short introduction about yourself here. You might share
+              what you study, what interests you, or what you hope to learn.
+            </p>
+          </div>
+          <a class="primary-link" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">A work in progress</p>
+          <h2 id="projects-title">Projects</h2>
+          <p>Your projects will appear here.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Personal Portfolio <span aria-hidden="true">·</span> SITE 1101</p>
+    </footer>
+  </body>
+</html>
