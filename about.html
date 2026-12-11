@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore Nadir Babazada's academic journey in NADIR MUSEUM, an interactive portfolio exhibition.">
+    <meta name="theme-color" content="#080808">
+    <title>NADIR MUSEUM | Nadir Babazada</title>
+    <link rel="stylesheet" href="style.css?v=20261211-4">
+    <script src="script.js?v=20261211-2" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="Nadir Babazada home"><span class="brand-mark" aria-hidden="true">NB</span><span>Nadir Babazada</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation-links" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+        <ul class="navigation-links" id="navigation-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="museum-page">
+      <section class="museum-entrance" id="museum-entrance" aria-labelledby="museum-title">
+        <div class="museum-entrance-copy">
+          <p class="eyebrow">A PERSONAL EXHIBITION</p>
+          <h1 id="museum-title">NADIR <span>MUSEUM</span></h1>
+          <p>A collection of the ideas, experiences, and interests that have shaped my academic journey. Enter the gallery, explore each exhibit, and discover the story one room at a time.</p>
+          <button class="primary-link museum-enter" id="enter-museum" type="button">Enter Nadir Museum <span aria-hidden="true">↗</span></button>
+          <p class="museum-entry-note">A short interactive resume. No tickets or payments required.</p>
+        </div>
+        <div class="museum-doorway" aria-hidden="true">
+          <div class="museum-door"><span>NB</span><i></i><b></b></div>
+          <div class="door-light"></div>
+        </div>
+        <span class="museum-entry-index" aria-hidden="true">EST. FOR ACADEMIC CURIOSITY · ADA UNIVERSITY</span>
+      </section>
+
+      <section class="museum-experience" id="museum-experience" aria-labelledby="gallery-title" hidden>
+        <div class="museum-toolbar">
+          <div><p class="eyebrow">NADIR MUSEUM</p><h2 id="gallery-title">The Exhibition</h2></div>
+          <button class="museum-exit" id="exit-museum" type="button">Leave museum <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="museum-progress" aria-live="polite">
+          <span class="museum-room-count" id="museum-room-count">GALLERY 01 / 05</span>
+          <div class="museum-progress-track" id="museum-progress-track" aria-label="Exhibition progress"></div>
+          <span class="museum-current-title" id="museum-current-title">Education</span>
+        </div>
+
+        <section class="museum-stage" id="museum-stage" tabindex="0" aria-label="Museum gallery. Use the down arrow or swipe left to continue.">
+          <div class="museum-ceiling" aria-hidden="true"></div>
+          <div class="museum-wall" aria-hidden="true">
+            <div class="museum-wall-trim"></div>
+            <div class="museum-sconce sconce-left"></div>
+            <div class="museum-sconce sconce-right"></div>
+            <div class="museum-spotlight"></div>
+            <div class="museum-frame">
+              <div class="museum-canvas" id="museum-canvas" data-art="education">
+                <span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span>
+                <span class="art-emblem" id="museum-art-emblem" aria-hidden="true">⌂</span>
+                <span class="art-caption" id="museum-art-caption">LEARNING, LAYER BY LAYER</span>
+              </div>
+            </div>
+            <div class="museum-plaque"><span id="museum-plaque-number">01</span><span id="museum-plaque-title">Education Gallery</span><span class="plaque-mark" aria-hidden="true">✦</span></div>
+          </div>
+          <div class="museum-floor" aria-hidden="true"><div class="floor-path"></div></div>
+          <div class="museum-visitor" aria-hidden="true"><span class="visitor-head"></span><span class="visitor-body"></span><span class="visitor-coat"></span><span class="visitor-shadow"></span></div>
+          <button class="inspect-exhibit" id="inspect-exhibit" type="button"><span class="inspect-icon" aria-hidden="true">＋</span> Inspect this exhibit</button>
+          <p class="museum-guide-tip" id="museum-guide-tip">Look closely. Every gallery holds a piece of the story.</p>
+        </section>
+
+        <div class="museum-controls">
+          <button class="museum-control museum-back" id="previous-exhibit" type="button" disabled><span aria-hidden="true">←</span> Previous gallery</button>
+          <p class="museum-controls-hint">Scroll down · press ↓ · swipe left</p>
+          <button class="museum-control museum-forward" id="advance-exhibit" type="button">Continue to next gallery <span aria-hidden="true">↓</span></button>
+        </div>
+      </section>
+
+      <dialog class="museum-dialog exhibit-dialog" id="exhibit-dialog" aria-labelledby="exhibit-dialog-title">
+        <form method="dialog"><button class="dialog-close" aria-label="Close exhibit details">×</button></form>
+        <p class="eyebrow" id="exhibit-dialog-label">GALLERY 01</p>
+        <h2 id="exhibit-dialog-title">Education</h2>
+        <div class="museum-dialog-content" id="exhibit-dialog-content"></div>
+      </dialog>
+
+      <dialog class="museum-dialog gate-dialog" id="gate-dialog" aria-labelledby="gate-dialog-title">
+        <form method="dialog"><button class="dialog-close" aria-label="Close the museum admission prompt">×</button></form>
+        <p class="eyebrow">THE CURATOR'S QUESTION</p>
+        <h2 id="gate-dialog-title">The next gallery awaits.</h2>
+        <p class="gate-copy">Museum tradition insists on a small admission fee. Fortunately, this one is entirely fictional.</p>
+        <button class="primary-link museum-pay" id="museum-pay" type="button">PAY $1,000,000 TO CONTINUE <span aria-hidden="true">↗</span></button>
+        <p class="museum-entry-note">No money, payment information, or transaction is involved. This button only opens the next exhibit.</p>
+      </dialog>
+    </main>
+    <footer class="site-footer">
+      <a class="footer-brand" href="index.html">Nadir Babazada <span>PORTFOLIO</span></a>
+      <p class="copyright">© 2026 Nadir Babazada. All rights reserved.</p>
+      <div class="footer-social">
+        <a class="github-link" href="https://github.com/nadirbeg/nadirbeg.github.io" target="_blank" rel="noopener noreferrer" aria-label="Visit the GitHub repository"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 .1.9 1.8 3.15 1.38.1-.72.4-1.22.72-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.15-3.02-.12-.29-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.98.72.79.77 1.4.77 2.1v3.14c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg><span>GitHub</span></a>
+        <a class="footer-contact" href="https://www.linkedin.com/in/nadir-babazada-03336a396/" target="_blank" rel="noopener noreferrer" aria-label="Visit Nadir Babazada on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.4 3.8A2.6 2.6 0 1 1 5.4 9a2.6 2.6 0 0 1 0-5.2ZM3.2 10.7h4.4V21H3.2V10.7Zm7 0h4.2v1.4h.1c.6-1.1 2-2.3 4.1-2.3 4.4 0 5.2 2.9 5.2 6.7V21h-4.4v-4.1c0-1.9 0-4.3-2.6-4.3s-3 2-3 4.1V21h-4.4V10.7Z"/></svg><span>LinkedIn</span></a>
+        <a class="footer-contact" href="mailto:nadirbabazad6@gmail.com" aria-label="Email Nadir Babazada"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.1L19.2 7H4.8l7.2 5.1Zm-8 4.9h16V8.8l-8 5.6-8-5.6V17Z"/></svg><span>Email</span></a>
+      </div>
+    </footer>
+  </body>
+</html>

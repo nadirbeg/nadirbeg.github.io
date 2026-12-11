@@ -3,57 +3,88 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Personal portfolio home page">
-    <title>Home | Personal Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Nadir Babazada is a Computer Science student at ADA University, exploring technology, programming, and creative learning.">
+    <meta name="theme-color" content="#080808">
+    <title>Nadir Babazada | Portfolio</title>
+    <link rel="stylesheet" href="style.css?v=20261211-4">
+    <script src="script.js?v=20261211-2" defer></script>
   </head>
   <body>
     <header class="site-header">
       <nav class="navigation" aria-label="Main navigation">
-        <a class="brand" href="#home">Portfolio</a>
-        <ul class="navigation-links">
-          <li><a href="#home" aria-current="page">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
+        <a class="brand" href="index.html" aria-label="Nadir Babazada home"><span class="brand-mark" aria-hidden="true">NB</span><span>Nadir Babazada</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation-links" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="navigation-links" id="navigation-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
         </ul>
       </nav>
     </header>
 
     <main>
-      <section class="hero" id="home" aria-labelledby="intro-title">
-        <div class="hero-content">
-          <div class="photo-frame">
-            <img
-              class="profile-photo"
-              src="images/profile-placeholder.svg"
-              alt="Profile photo placeholder"
-              width="176"
-              height="176"
-            >
+      <section class="hero" aria-labelledby="intro-title">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> ADA UNIVERSITY <span class="eyebrow-divider">|</span> SITE 1101</p>
+          <p class="hero-kicker">Computer Science Student at ADA University</p>
+          <h1 id="intro-title">Nadir <span>Babazada</span></h1>
+          <p class="introduction">This portfolio is part of my SITE 1101 course project and a snapshot of my academic journey. I enjoy learning, building, and exploring technology—turning ideas into practical projects one step at a time.</p>
+          <div class="hero-actions">
+            <a class="secondary-link" href="about.html">About me <span aria-hidden="true">↗</span></a>
+            <a class="primary-link" href="projects.html">Explore my projects <span aria-hidden="true">↗</span></a>
           </div>
-          <p class="eyebrow">SITE 1101 · ADA University</p>
-          <h1 id="intro-title">Hello, and welcome.</h1>
-          <div class="introduction" id="about">
-            <p>
-              Add a short introduction about yourself here. You might share
-              what you study, what interests you, or what you hope to learn.
-            </p>
-          </div>
-          <a class="primary-link" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
         </div>
+        <div class="champion-composition" aria-label="Portrait and original championship belt illustration">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <div class="photo-frame">
+            <img class="profile-photo" src="images/profile-placeholder.svg" data-personal-photo="images/profile.jpg" alt="Temporary portrait placeholder; replace with Nadir Babazada's photograph" width="360" height="360">
+          </div>
+          <p class="portrait-caption">THE NEXT CHAPTER <span>•</span> ADA</p>
+          <svg class="championship-belt" viewBox="0 0 740 190" role="img" aria-labelledby="belt-title belt-description">
+            <title id="belt-title">Original championship belt illustration</title>
+            <desc id="belt-description">A gold and crimson championship belt graphic, illustrated with decorative geometric details.</desc>
+            <defs>
+              <linearGradient id="strap" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#201b11"/><stop offset=".5" stop-color="#6a5017"/><stop offset="1" stop-color="#211a0d"/></linearGradient>
+              <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".26" stop-color="#d4af37"/><stop offset=".55" stop-color="#8d681c"/><stop offset=".8" stop-color="#f0d16c"/><stop offset="1" stop-color="#a98226"/></linearGradient>
+            </defs>
+            <path d="M31 48 160 65l74 22h272l74-22 129-17-18 94-129-13-56 19H234l-56-19-129 13z" fill="url(#strap)" stroke="#8e6d22" stroke-width="5"/>
+            <path d="m61 64 104 12 40 15-16 42-39-13-99-9zM679 64 575 76l-40 15 16 42 39-13 99-9z" fill="#a4161a" stroke="url(#metal)" stroke-width="5"/>
+            <path d="m245 59-18 25 18 52h250l18-52-18-25z" fill="url(#metal)" stroke="#f9e28a" stroke-width="5"/>
+            <path d="m370 69 18 25-18 25-18-25z" fill="#a4161a" stroke="#fff0a6" stroke-width="3"/>
+            <circle cx="370" cy="94" r="9" fill="#f5dc7c"/>
+            <path d="M269 72h31m140 0h31M252 122h25m186 0h25" stroke="#fff0a6" stroke-width="3" opacity=".8"/>
+            <text x="370" y="153" text-anchor="middle" fill="#d4af37" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="4">DISCIPLINE • AMBITION • GROWTH</text>
+            <g fill="#f7df83"><circle cx="100" cy="95" r="4"/><circle cx="134" cy="102" r="4"/><circle cx="640" cy="95" r="4"/><circle cx="606" cy="102" r="4"/></g>
+          </svg>
+          <span class="composition-index" aria-hidden="true">01 <i></i> 03</span>
+        </div>
+        <div class="hero-side-label" aria-hidden="true">PORTFOLIO • SITE 1101</div>
       </section>
 
-      <section class="projects-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <p class="eyebrow">A work in progress</p>
-          <h2 id="projects-title">Projects</h2>
-          <p>Your projects will appear here.</p>
+      <section class="projects-section" aria-labelledby="projects-title">
+        <div class="section-topline"><p class="eyebrow">PROJECT PREVIEW</p><span class="section-number">01 / PROJECTS</span></div>
+        <div class="section-heading reveal"><h2 id="projects-title">Selected<br><span>coursework.</span></h2><p>Three projects from my SITE 1101 learning journey. Explore each project and its video presentation.</p></div>
+        <div class="project-grid">
+          <a class="project-card reveal" href="projects.html#logic-gates"><span class="card-index">01</span><span class="card-art art-one" aria-hidden="true"><span class="art-ring"></span><span class="art-cross">+</span></span><span class="card-label">COURSE PROJECT</span><h3>Logic Gates</h3><span class="card-arrow" aria-hidden="true">↗</span></a>
+          <a class="project-card reveal" href="projects.html#hour-of-ai"><span class="card-index">02</span><span class="card-art art-two" aria-hidden="true"><span class="code-mark">&lt;/&gt;</span></span><span class="card-label">COURSE PROJECT</span><h3>Hour of AI</h3><span class="card-arrow" aria-hidden="true">↗</span></a>
+          <a class="project-card reveal" href="projects.html#robotics"><span class="card-index">03</span><span class="card-art art-three" aria-hidden="true"><span class="robot-mark">◇</span><span class="robot-orbit"></span></span><span class="card-label">TECHNOLOGY PROJECT</span><h3>Robotics</h3><span class="card-arrow" aria-hidden="true">↗</span></a>
         </div>
+        <a class="text-link" href="projects.html">View all projects <span aria-hidden="true">→</span></a>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>Personal Portfolio <span aria-hidden="true">·</span> SITE 1101</p>
+      <a class="footer-brand" href="index.html">Nadir Babazada <span>PORTFOLIO</span></a>
+      <p>ADA UNIVERSITY <span class="eyebrow-divider">|</span> SITE 1101</p>
+      <p class="copyright">© 2026 Nadir Babazada. All rights reserved.</p>
+      <div class="footer-social">
+        <a class="github-link" href="https://github.com/nadirbeg/nadirbeg.github.io" target="_blank" rel="noopener noreferrer" aria-label="Visit the GitHub repository"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 .1.9 1.8 3.15 1.38.1-.72.4-1.22.72-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.15-3.02-.12-.29-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.27-5.14 5.55.41.36.77 1.04.77 2.1v3.14c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg><span>GitHub</span></a>
+        <a class="footer-contact" href="https://www.linkedin.com/in/nadir-babazada-03336a396/" target="_blank" rel="noopener noreferrer" aria-label="Visit Nadir Babazada on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.4 3.8A2.6 2.6 0 1 1 5.4 9a2.6 2.6 0 0 1 0-5.2ZM3.2 10.7h4.4V21H3.2V10.7Zm7 0h4.2v1.4h.1c.6-1.1 2-2.3 4.1-2.3 4.4 0 5.2 2.9 5.2 6.7V21h-4.4v-4.1c0-1.9 0-4.3-2.6-4.3s-3 2-3 4.1V21h-4.4V10.7Z"/></svg><span>LinkedIn</span></a>
+        <a class="footer-contact" href="mailto:nadirbabazad6@gmail.com" aria-label="Email Nadir Babazada"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.1L19.2 7H4.8l7.2 5.1Zm-8 4.9h16V8.8l-8 5.6-8-5.6V17Z"/></svg><span>Email</span></a>
+      </div>
     </footer>
   </body>
 </html>
