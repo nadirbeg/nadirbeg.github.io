@@ -3,11 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore Nadir Babazada's academic journey in NADIR MUSEUM, an interactive portfolio exhibition.">
+    <meta name="description" content="Explore Nadir Babazada's academic journey and Cosmic Journey arcade game.">
     <meta name="theme-color" content="#080808">
-    <title>NADIR MUSEUM | Nadir Babazada</title>
-    <link rel="stylesheet" href="style.css?v=20261211-4">
-    <script src="script.js?v=20261211-2" defer></script>
+    <title>About Nadir Babazada | Cosmic Journey</title>
+    <link rel="stylesheet" href="style.css?v=20261211-5">
+    <link rel="stylesheet" href="css/cosmic-journey.css">
+    <script src="script.js?v=20261211-4" defer></script>
+    <script src="js/cosmic-journey.js?v=20261211-2" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -21,77 +23,246 @@
         </ul>
       </nav>
     </header>
-    <main class="museum-page">
-      <section class="museum-entrance" id="museum-entrance" aria-labelledby="museum-title">
-        <div class="museum-entrance-copy">
-          <p class="eyebrow">A PERSONAL EXHIBITION</p>
-          <h1 id="museum-title">NADIR <span>MUSEUM</span></h1>
-          <p>A collection of the ideas, experiences, and interests that have shaped my academic journey. Enter the gallery, explore each exhibit, and discover the story one room at a time.</p>
-          <button class="primary-link museum-enter" id="enter-museum" type="button">Enter Nadir Museum <span aria-hidden="true">↗</span></button>
-          <p class="museum-entry-note">A short interactive resume. No tickets or payments required.</p>
-        </div>
-        <div class="museum-doorway" aria-hidden="true">
-          <div class="museum-door"><span>NB</span><i></i><b></b></div>
-          <div class="door-light"></div>
-        </div>
-        <span class="museum-entry-index" aria-hidden="true">EST. FOR ACADEMIC CURIOSITY · ADA UNIVERSITY</span>
-      </section>
+    <main>
+      <section class="cosmic-journey" id="cosmic-journey" aria-labelledby="cosmic-title">
+        <header class="cosmic-heading">
+          <p class="eyebrow">AN INTERACTIVE ARCADE EXPERIENCE</p>
+          <h1 id="cosmic-title">NADIR: <span>COSMIC JOURNEY</span></h1>
+          <p>Discover my journey through space, one achievement at a time.</p>
+        </header>
 
-      <section class="museum-experience" id="museum-experience" aria-labelledby="gallery-title" hidden>
-        <div class="museum-toolbar">
-          <div><p class="eyebrow">NADIR MUSEUM</p><h2 id="gallery-title">The Exhibition</h2></div>
-          <button class="museum-exit" id="exit-museum" type="button">Leave museum <span aria-hidden="true">↗</span></button>
-        </div>
-        <div class="museum-progress" aria-live="polite">
-          <span class="museum-room-count" id="museum-room-count">GALLERY 01 / 05</span>
-          <div class="museum-progress-track" id="museum-progress-track" aria-label="Exhibition progress"></div>
-          <span class="museum-current-title" id="museum-current-title">Education</span>
-        </div>
-
-        <section class="museum-stage" id="museum-stage" tabindex="0" aria-label="Museum gallery. Use the down arrow or swipe left to continue.">
-          <div class="museum-ceiling" aria-hidden="true"></div>
-          <div class="museum-wall" aria-hidden="true">
-            <div class="museum-wall-trim"></div>
-            <div class="museum-sconce sconce-left"></div>
-            <div class="museum-sconce sconce-right"></div>
-            <div class="museum-spotlight"></div>
-            <div class="museum-frame">
-              <div class="museum-canvas" id="museum-canvas" data-art="education">
-                <span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span>
-                <span class="art-emblem" id="museum-art-emblem" aria-hidden="true">⌂</span>
-                <span class="art-caption" id="museum-art-caption">LEARNING, LAYER BY LAYER</span>
-              </div>
+        <div class="cosmic-console">
+          <div class="cosmic-hud" aria-label="Mission dashboard">
+            <div class="cosmic-stat"><span class="cosmic-stat-label">SCORE</span><strong id="cosmic-score">000000</strong></div>
+            <div class="cosmic-stat cosmic-progress-stat">
+              <span class="cosmic-stat-label">JOURNEY DATA</span>
+              <strong id="cosmic-progress-count">0 / 0</strong>
+              <progress id="cosmic-progress" value="0" max="1" aria-label="Personal information unlocked">0</progress>
             </div>
-            <div class="museum-plaque"><span id="museum-plaque-number">01</span><span id="museum-plaque-title">Education Gallery</span><span class="plaque-mark" aria-hidden="true">✦</span></div>
+            <div class="cosmic-state" id="cosmic-state" aria-live="polite">SYSTEM READY</div>
+            <div class="cosmic-hud-actions">
+              <button class="cosmic-utility" id="cosmic-pause" type="button" disabled>Pause</button>
+              <button class="cosmic-utility" id="cosmic-sound" type="button" aria-pressed="false">Sound: Off</button>
+              <button class="cosmic-utility" id="cosmic-restart" type="button">Restart</button>
+            </div>
           </div>
-          <div class="museum-floor" aria-hidden="true"><div class="floor-path"></div></div>
-          <div class="museum-visitor" aria-hidden="true"><span class="visitor-head"></span><span class="visitor-body"></span><span class="visitor-coat"></span><span class="visitor-shadow"></span></div>
-          <button class="inspect-exhibit" id="inspect-exhibit" type="button"><span class="inspect-icon" aria-hidden="true">＋</span> Inspect this exhibit</button>
-          <p class="museum-guide-tip" id="museum-guide-tip">Look closely. Every gallery holds a piece of the story.</p>
-        </section>
 
-        <div class="museum-controls">
-          <button class="museum-control museum-back" id="previous-exhibit" type="button" disabled><span aria-hidden="true">←</span> Previous gallery</button>
-          <p class="museum-controls-hint">Scroll down · press ↓ · swipe left</p>
-          <button class="museum-control museum-forward" id="advance-exhibit" type="button">Continue to next gallery <span aria-hidden="true">↓</span></button>
+          <div class="cosmic-stage" id="cosmic-stage">
+            <canvas class="cosmic-canvas" id="cosmic-canvas" tabindex="0" role="img" aria-label="Space-shooter game. Use left and right arrows or A and D to move, and Space to fire."></canvas>
+            <article class="cosmic-transmission" id="cosmic-transmission" aria-hidden="true" hidden>
+              <span class="cosmic-overline" id="cosmic-transmission-category"></span>
+              <h3 id="cosmic-transmission-title"></h3>
+              <p id="cosmic-transmission-body"></p>
+            </article>
+            <div class="cosmic-overlay" id="cosmic-overlay">
+              <section class="cosmic-screen" id="cosmic-start-screen" aria-labelledby="cosmic-start-title">
+                <p class="cosmic-overline">FLIGHT CONTROL · ADA UNIVERSITY</p>
+                <h3 id="cosmic-start-title">Your journey<br>starts here.</h3>
+                <p>Steer through the meteor field. Each hit uncovers another part of my real story.</p>
+                <button class="cosmic-primary" id="cosmic-start" type="button"><span id="cosmic-start-label">Start game</span><span aria-hidden="true">→</span></button>
+                <p class="cosmic-controls-hint">Move: ← → or A / D <span>·</span> Fire: Space / click</p>
+              </section>
+              <section class="cosmic-screen" id="cosmic-pause-screen" aria-labelledby="cosmic-pause-title" hidden>
+                <p class="cosmic-overline">FLIGHT CONTROL</p>
+                <h3 id="cosmic-pause-title">Mission paused.</h3>
+                <p>Your progress is saved. Resume when you are ready.</p>
+                <button class="cosmic-primary" id="cosmic-resume" type="button">Resume flight <span aria-hidden="true">→</span></button>
+              </section>
+              <section class="cosmic-screen cosmic-completion" id="cosmic-complete-screen" aria-labelledby="cosmic-complete-title" hidden>
+                <p class="cosmic-overline">FLIGHT LOG COMPLETE · ALL DATA RECOVERED</p>
+                <h3 id="cosmic-complete-title">MISSION COMPLETE</h3>
+                <p>Every journey is made of experiences, challenges, and achievements.</p>
+                <p>Thank you for exploring my journey!</p>
+                <a class="cosmic-primary" href="#about-details">Return to About <span aria-hidden="true">↓</span></a>
+              </section>
+            </div>
+          </div>
+
+          <div class="cosmic-mobile-controls" aria-label="Touch controls">
+            <button type="button" data-cosmic-input="left" aria-label="Move spaceship left">←</button>
+            <button type="button" data-cosmic-input="fire" aria-label="Fire laser">FIRE</button>
+            <button type="button" data-cosmic-input="right" aria-label="Move spaceship right">→</button>
+          </div>
+
+          <section class="cosmic-log" aria-labelledby="cosmic-log-title">
+            <div class="cosmic-log-heading">
+              <div><p class="cosmic-overline">RECOVERED TRANSMISSIONS</p><h3 id="cosmic-log-title">Journey log</h3></div>
+              <span id="cosmic-log-summary">0 of 21 discovered</span>
+            </div>
+            <p class="cosmic-log-empty" id="cosmic-log-empty">Destroy a meteor to uncover the first transmission.</p>
+            <ol class="cosmic-discoveries" id="cosmic-discoveries" aria-label="Discovered personal information"></ol>
+          </section>
+          <p class="cosmic-announcement" id="cosmic-announcement" aria-live="polite"></p>
+          <p class="cosmic-error" id="cosmic-error" role="alert" hidden></p>
         </div>
       </section>
 
-      <dialog class="museum-dialog exhibit-dialog" id="exhibit-dialog" aria-labelledby="exhibit-dialog-title">
-        <form method="dialog"><button class="dialog-close" aria-label="Close exhibit details">×</button></form>
-        <p class="eyebrow" id="exhibit-dialog-label">GALLERY 01</p>
-        <h2 id="exhibit-dialog-title">Education</h2>
-        <div class="museum-dialog-content" id="exhibit-dialog-content"></div>
-      </dialog>
+      <section class="journey-about" id="about-details" aria-labelledby="journey-about-title">
+        <div class="journey-about-heading">
+          <p class="eyebrow">THE STORY BEHIND MY JOURNEY</p>
+          <h2 id="journey-about-title">My journey, <span>in full.</span></h2>
+          <p>These are the details behind my journey. Every item remains available here, whether or not you play.</p>
+        </div>
+        <article class="journey-card journey-background" data-journey-item data-category="Background" data-icon="✦">
+          <p class="journey-category-label">BACKGROUND</p>
+          <h3>What drives my work</h3>
+          <div class="journey-copy">
+            <p>I combine mathematical depth, Computer Science education, and a commitment to helping others understand complex ideas. My academic journey is built around disciplined preparation, logical reasoning, and continuous improvement.</p>
+          </div>
+        </article>
 
-      <dialog class="museum-dialog gate-dialog" id="gate-dialog" aria-labelledby="gate-dialog-title">
-        <form method="dialog"><button class="dialog-close" aria-label="Close the museum admission prompt">×</button></form>
-        <p class="eyebrow">THE CURATOR'S QUESTION</p>
-        <h2 id="gate-dialog-title">The next gallery awaits.</h2>
-        <p class="gate-copy">Museum tradition insists on a small admission fee. Fortunately, this one is entirely fictional.</p>
-        <button class="primary-link museum-pay" id="museum-pay" type="button">PAY $1,000,000 TO CONTINUE <span aria-hidden="true">↗</span></button>
-        <p class="museum-entry-note">No money, payment information, or transaction is involved. This button only opens the next exhibit.</p>
-      </dialog>
+        <div class="journey-category-grid">
+          <section class="journey-category">
+            <p class="journey-category-label">01 / EDUCATION</p>
+            <h3>Education</h3>
+            <article class="journey-card" data-journey-item data-category="Education" data-icon="⌂">
+              <h4>Academic journey</h4>
+              <div class="journey-copy"><p>My academic journey connects an earlier education at FRİTL with my current Computer Science studies at ADA University.</p></div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Education" data-icon="⌂">
+              <h4>FRİTL</h4>
+              <div class="journey-copy"><p>I studied at FRİTL, where I developed the foundation that would later support my interest in mathematics, problem-solving, and advanced analytical study.</p></div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Education" data-icon="⌂">
+              <h4>ADA University</h4>
+              <div class="journey-copy"><p>I am currently studying Computer Science at ADA University, combining technical learning with my established mathematical background and interests.</p></div>
+            </article>
+          </section>
+
+          <section class="journey-category">
+            <p class="journey-category-label">02 / MATHEMATICS</p>
+            <h3>Mathematical achievement</h3>
+            <article class="journey-card" data-journey-item data-category="Mathematics" data-icon="∑">
+              <h4>Republican Subject Olympiads</h4>
+              <div class="journey-copy">
+                <p>I am a winner of the Republican Subject Olympiads (Respublika Fənn Olimpiadaları — RFO). Mathematics remains a central part of my academic identity.</p>
+                <p>I am a winner of the Republican Subject Olympiads (Respublika Fənn Olimpiadaları — RFO). Mathematics remains one of the most important parts of my academic identity.</p>
+              </div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Mathematics" data-icon="∑">
+              <h4>Advanced problem solving</h4>
+              <div class="journey-copy">
+                <p>I enjoy complex mathematical problems and exploring difficult concepts.</p>
+                <p>I enjoy solving complex mathematical problems, exploring difficult concepts, and developing a deeper understanding rather than stopping at a quick answer.</p>
+              </div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Mathematics" data-icon="∑">
+              <h4>What Olympiad preparation builds</h4>
+              <div class="journey-copy">
+                <p>Olympiad preparation has strengthened analytical reasoning, creativity, logic, persistence, independent problem-solving, attention to detail, and intellectual curiosity.</p>
+                <p>The specific strengths I have developed include:</p>
+                <ul>
+                  <li>Advanced analytical reasoning</li>
+                  <li>Mathematical creativity</li>
+                  <li>Logical thinking</li>
+                  <li>Persistence</li>
+                  <li>Independent problem-solving</li>
+                  <li>Attention to detail</li>
+                  <li>Intellectual curiosity</li>
+                </ul>
+              </div>
+            </article>
+          </section>
+
+          <section class="journey-category">
+            <p class="journey-category-label">03 / TEACHING</p>
+            <h3>Teaching experience</h3>
+            <article class="journey-card" data-journey-item data-category="Teaching" data-icon="∴">
+              <h4>Teaching mathematics</h4>
+              <div class="journey-copy"><p>Teaching mathematics is an important part of how I work with ideas and support other learners.</p></div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Teaching" data-icon="∴">
+              <h4>Online Mathematics Olympiad tutor</h4>
+              <div class="journey-copy">
+                <p>I currently work as an online Mathematics Olympiad tutor, teaching mathematical concepts and preparing students for competitions.</p>
+                <p>I currently work as an online Mathematics Olympiad tutor, teaching students mathematical concepts and preparing them for mathematical olympiad competitions.</p>
+              </div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Teaching" data-icon="∴">
+              <h4>Array Course and mentoring</h4>
+              <div class="journey-copy">
+                <p>I previously taught at Array Course. Teaching has developed my leadership, communication, mentoring, responsibility, patience, and adaptability.</p>
+                <p>I previously taught at Array Course. These experiences have strengthened my leadership, communication, ability to explain complicated concepts, mentoring skills, responsibility, patience, and adaptability.</p>
+              </div>
+            </article>
+          </section>
+
+          <section class="journey-category">
+            <p class="journey-category-label">04 / STRENGTHS</p>
+            <h3>Skills and strengths</h3>
+            <article class="journey-card" data-journey-item data-category="Strengths" data-icon="◇">
+              <h4>My approach</h4>
+              <div class="journey-copy"><p>My approach brings together analytical thinking, strategic planning, clear communication, and a commitment to steady growth.</p></div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Strengths" data-icon="◇">
+              <h4>Analytical mindset</h4>
+              <div class="journey-copy">
+                <p>Analytical thinking and logical reasoning, shaped by mathematics and Computer Science.</p>
+                <p>Using mathematics and Computer Science to examine problems carefully.</p>
+              </div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Strengths" data-icon="◇">
+              <h4>Strategic thinking</h4>
+              <div class="journey-copy">
+                <p>Strategic planning, inspired by chess and careful consideration of possibilities.</p>
+                <p>Learning from chess to plan ahead and evaluate decisions.</p>
+              </div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Strengths" data-icon="◇">
+              <h4>Problem-solving</h4>
+              <div class="journey-copy"><p>Persisting through difficult concepts until understanding becomes clear.</p></div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Strengths" data-icon="◇">
+              <h4>Leadership and communication</h4>
+              <div class="journey-copy">
+                <p>Communication and leadership, developed through teaching and mentoring.</p>
+                <p>Turning knowledge into clear explanations through teaching and mentoring.</p>
+              </div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Strengths" data-icon="◇">
+              <h4>Discipline</h4>
+              <div class="journey-copy">
+                <p>Discipline and continuous learning across study, work, and personal interests.</p>
+                <p>Building consistent preparation habits in academics and personal interests.</p>
+              </div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Strengths" data-icon="◇">
+              <h4>Continuous learning</h4>
+              <div class="journey-copy"><p>Remaining curious, adaptable, and open to deeper understanding.</p></div>
+            </article>
+          </section>
+
+          <section class="journey-category">
+            <p class="journey-category-label">05 / INTERESTS</p>
+            <h3>Personal interests</h3>
+            <article class="journey-card" data-journey-item data-category="Interests" data-icon="♟">
+              <h4>Beyond formal study</h4>
+              <div class="journey-copy"><p>Outside formal study, I make time for interests that challenge my thinking and connect learning with people.</p></div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Interests" data-icon="∑">
+              <h4>Advanced mathematics</h4>
+              <div class="journey-copy">
+                <p>Advanced mathematics and complex problem solving.</p>
+                <p>I enjoy challenging problems, difficult ideas, and improving my logical reasoning through careful exploration.</p>
+              </div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Interests" data-icon="♜">
+              <h4>Chess</h4>
+              <div class="journey-copy">
+                <p>Chess, which encourages strategic thinking, patience, and planning.</p>
+                <p>Chess develops strategic thinking, patience, planning, and the ability to evaluate possibilities before making decisions.</p>
+              </div>
+            </article>
+            <article class="journey-card" data-journey-item data-category="Interests" data-icon="◉">
+              <h4>Football</h4>
+              <div class="journey-copy">
+                <p>Football, which reflects teamwork, coordination, discipline, and shared goals.</p>
+                <p>Football reflects teamwork, discipline, coordination, determination, and the value of working toward a shared objective.</p>
+              </div>
+            </article>
+          </section>
+        </div>
+      </section>
     </main>
     <footer class="site-footer">
       <a class="footer-brand" href="index.html">Nadir Babazada <span>PORTFOLIO</span></a>

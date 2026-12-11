@@ -5,10 +5,12 @@ A responsive personal portfolio for my SITE 1101 course at ADA University, using
 ## Pages and files
 
 - `index.html` — Academic introduction, profile portrait, and project preview
-- `about.html` — NADIR MUSEUM, an interactive exhibition-style resume
+- `about.html` — the complete About information and NADIR: COSMIC JOURNEY
 - `projects.html` — Logic Gates, Hour of AI, and Robotics video cards
-- `style.css` — Shared responsive design system and museum environment
-- `script.js` — Mobile navigation, image fallbacks, reveal effects, and museum interactions
+- `style.css` — Shared responsive design system
+- `script.js` — Mobile navigation, image fallbacks, and reveal effects
+- `css/cosmic-journey.css` — Arcade and full About-content presentation
+- `js/cosmic-journey.js` — Canvas shooter, controls, sound, and progressive information reveals
 - `images/` — Profile portrait and image assets
 - `ai-chat.md` — Record of AI-assisted project work
 
@@ -42,9 +44,11 @@ The accessible YouTube metadata identified these titles:
 
 Project descriptions are intentionally conservative. Add a short summary of what each video demonstrates to replace the prompts in `projects.html`.
 
-## NADIR MUSEUM
+## NADIR: COSMIC JOURNEY
 
-Enter the museum from `about.html`. Inspect the current exhibit, then use the on-screen controls, Arrow keys, mouse wheel, or a left swipe to explore. Advancing between exhibits displays the fictional `$1,000,000` gate; it does not process a payment. The movement follows the supplied interactive-resume reference at a high level, using original portfolio artwork and code.
+The About page contains a playable space shooter. Move with the arrow keys or `A`/`D`, and fire with `Space` or a mouse click. On phones and tablets, drag the ship or use the on-screen left, fire, and right controls. Meteors enter from the top and side boundaries on varied trajectories. Use the Pause, Sound, and Restart controls as needed.
+
+The game's 21 personal-information transmissions are read directly from the visible `#about-details` section in `about.html`; edit those About cards to update the game. A meteor that gets past the ship does not skip any information. Restarting preserves already discovered transmissions, and the complete About information remains readable on the page whether or not the game is played.
 
 ## Links
 
