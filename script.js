@@ -35,15 +35,26 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }
 
-document.querySelectorAll(".video-image").forEach((image) => {
-  image.addEventListener("error", () => {
-    if (!image.dataset.fallbackUsed && image.dataset.fallback && image.src !== image.dataset.fallback) {
-      image.dataset.fallbackUsed = "true";
-      image.src = image.dataset.fallback;
-      return;
-    }
+// Central project image configuration.
+// Add your images to the images folder and change these filenames in one place.
+const projectImages = {
+  "logic-gates": "images/logic-gates-project.jpg",
+  "hour-of-ai": "images/hour-of-ai-project.jpg",
+  robotics: "images/robotics-project.jpg"
+};
 
+document.querySelectorAll("[data-project-image]").forEach((image) => {
+  const projectKey = image.dataset.projectImage;
+  if (!projectKey || !projectImages[projectKey]) return;
+
+  image.addEventListener("load", () => {
+    image.classList.add("is-loaded");
+    image.closest(".card-art")?.classList.add("has-project-image");
+  });
+  image.addEventListener("error", () => {
     image.hidden = true;
+    image.closest(".card-art")?.classList.add("project-image-missing");
     image.closest(".video-thumbnail")?.classList.add("thumbnail-missing");
   });
+  image.src = projectImages[projectKey];
 });
